@@ -1,0 +1,6 @@
+.credentials.json
+.last-cleanup
+sessions/
+backups/
+projects/
+ide/
